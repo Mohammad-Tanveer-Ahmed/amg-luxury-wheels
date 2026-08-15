@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Available Cars | AMG Luxury Wheels</title>
+<link rel="icon" type="image/png" href="assets/favicon/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cars.css">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <div class="container navbar">
+
+        <a href="index.html" class="logo">
+
+            <img src="assets/logo/logo.png" alt="Logo">
+
+            <span>AMG Luxury Wheels</span>
+
+        </a>
+
+        <nav>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="cars.html" class="active">Available Cars</a></li>
+
+                <li><a href="about.html">About</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+                <li><a href="admin-login.html" class="admin-btn">Admin</a></li>
+
+            </ul>
+
+        </nav>
+
+        <button class="menu-toggle">☰</button>
+
+    </div>
+
+</header>
+
+<!-- ================= PAGE HERO ================= -->
+
+<section class="page-hero">
+
+    <div class="container">
+
+        <h1>Available Cars</h1>
+
+        <p>
+            Browse our latest collection of quality pre-owned vehicles.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= FILTERS ================= -->
+
+<section class="filters">
+
+    <div class="container">
+
+        <div class="filter-grid">
+
+            <input
+                id="searchInput"
+                type="text"
+                placeholder="Search Brand / Model">
+
+            <select id="fuelFilter">
+
+                <option value="">All Fuel</option>
+
+                <option>Petrol</option>
+
+                <option>Diesel</option>
+
+                <option>CNG</option>
+
+                <option>Electric</option>
+
+            </select>
+
+            <select id="transmissionFilter">
+
+                <option value="">All Transmission</option>
+
+                <option>Manual</option>
+
+                <option>Automatic</option>
+
+            </select>
+
+            <select id="yearFilter">
+
+                <option value="">All Years</option>
+
+                <option>2026</option>
+                <option>2025</option>
+                <option>2024</option>
+                <option>2023</option>
+                <option>2022</option>
+                <option>2021</option>
+                <option>2020</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CAR LIST ================= -->
+
+<section class="cars-list">
+
+    <div class="container">
+
+        <div class="cars-grid">
+
+            <!-- Dynamic Firebase Cars Here -->
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <div class="container">
+
+        <div class="copyright">
+
+            © 2026 AMG Luxury Wheels
+
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="js/app.js"></script>
+<script type="module" src="js/cars.js"></script>
+
+</body>
+
+</html>

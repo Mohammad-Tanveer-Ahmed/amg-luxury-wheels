@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Add New Car | AMG Luxury Wheels</title>
+<link rel="icon" type="image/png" href="assets/favicon/favicon.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/admin.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+<div class="container navbar">
+
+<a href="dashboard.html" class="logo">
+
+<img src="assets/logo/logo.png" alt="Logo">
+
+<span>AMG Luxury Wheels</span>
+
+</a>
+
+</div>
+
+</header>
+
+<section class="page-hero">
+
+<div class="container">
+
+<h1>Add New Car</h1>
+
+<p>Fill in the vehicle details and publish.</p>
+
+</div>
+
+</section>
+
+<section class="admin-login">
+
+<div class="container">
+
+<div class="login-card">
+
+<form id="addCarForm">
+
+    <input type="text" id="brand" placeholder="Brand" required>
+
+    <input type="text" id="model" placeholder="Model" required>
+
+    <input type="text" id="variant" placeholder="Variant">
+
+    <input type="number" id="price" placeholder="Price">
+
+    <input type="number" id="year" placeholder="Year">
+
+    <select id="fuel">
+        <option value="">Fuel Type</option>
+        <option>Petrol</option>
+        <option>Diesel</option>
+        <option>CNG</option>
+        <option>Electric</option>
+    </select>
+
+    <select id="transmission">
+        <option value="">Transmission</option>
+        <option>Manual</option>
+        <option>Automatic</option>
+    </select>
+
+    <input type="text" id="ownership" placeholder="Ownership">
+
+    <input type="number" id="kms" placeholder="Kilometers Driven">
+
+    <input type="text" id="insurance" placeholder="Insurance">
+
+    <input type="text" id="registration" placeholder="Registration Number">
+
+    <textarea id="description" placeholder="Description" rows="5"></textarea>
+
+    <textarea id="features" placeholder="Features" rows="5"></textarea>
+
+    <input type="text" id="location" placeholder="Location">
+
+    <label><strong>Upload Car Photos</strong></label>
+
+    <input
+        id="carImages"
+        type="file"
+        multiple
+        accept="image/*">
+
+    <button
+        id="submitBtn"
+        class="btn btn-primary"
+        type="submit">
+        Publish Car
+    </button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="js/app.js"></script>
+<script type="module" src="js/add-car.js"></script>
+
+</body>
+
+</html>

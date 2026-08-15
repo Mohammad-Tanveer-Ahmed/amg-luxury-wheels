@@ -1,0 +1,205 @@
+/*=========================================
+  CAR DETAILS PAGE
+=========================================*/
+
+.car-details-page{
+
+    padding:70px 0;
+
+}
+
+.car-details-grid{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:50px;
+
+    align-items:start;
+
+}
+
+/*=========================================
+  IMAGE GALLERY
+=========================================*/
+
+.gallery{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+.main-car-image{
+
+    width:100%;
+
+    height:420px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    border:1px solid var(--border);
+
+    box-shadow:var(--shadow);
+
+}
+
+.thumbnails{
+
+    display:flex;
+
+    gap:12px;
+
+    flex-wrap:wrap;
+
+}
+
+.thumbnail{
+
+    width:90px;
+
+    height:70px;
+
+    object-fit:cover;
+
+    cursor:pointer;
+
+    border-radius:12px;
+
+    border:2px solid transparent;
+
+    transition:var(--transition);
+
+}
+
+.thumbnail:hover{
+
+    border-color:var(--primary);
+
+    transform:scale(1.05);
+
+}
+
+/*=========================================
+  CAR INFORMATION
+=========================================*/
+
+.car-info{
+
+    background:#fff;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    border:1px solid var(--border);
+
+    box-shadow:var(--shadow);
+
+}
+
+.car-info h2{
+
+    margin-bottom:10px;
+
+}
+
+.car-info h3{
+
+    color:var(--primary);
+
+    margin-bottom:20px;
+
+}
+
+.car-info p{
+
+    margin-bottom:12px;
+
+}
+
+.car-info hr{
+
+    margin:25px 0;
+
+    border:none;
+
+    border-top:1px solid var(--border);
+
+}
+
+.car-info .btn{
+
+    width:100%;
+
+    margin-top:15px;
+
+}
+
+/*=========================================
+  EMPTY STATE
+=========================================*/
+
+.empty-state{
+
+    max-width:700px;
+
+    margin:auto;
+
+    text-align:center;
+
+}
+
+.empty-state .btn{
+
+    margin-top:25px;
+
+}
+
+/*=========================================
+  RESPONSIVE
+=========================================*/
+
+@media(max-width:768px){
+
+.car-details-page{
+
+padding:50px 0;
+
+}
+
+.car-details-grid{
+
+grid-template-columns:1fr;
+
+gap:30px;
+
+}
+
+.main-car-image{
+
+height:260px;
+
+}
+
+.thumbnail{
+
+width:75px;
+
+height:60px;
+
+}
+
+.car-info{
+
+padding:22px;
+
+}
+
+}

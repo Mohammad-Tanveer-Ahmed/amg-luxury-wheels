@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ==========================================
+         Basic Meta
+    =========================================== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AMG Luxury Wheels | Quality Used Cars</title>
+    <link rel="icon" type="image/png" href="assets/favicon/favicon.png">
+
+    <meta name="description"
+        content="AMG Luxury Wheels offers quality inspected used cars at affordable prices. Find your next vehicle with confidence.">
+
+    <meta name="keywords"
+        content="used cars, second hand cars, luxury wheels, car dealer, pre owned cars">
+
+    <meta name="author"
+        content="AMG Luxury Wheels">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="AMG Luxury Wheels">
+    <meta property="og:description" content="Quality Used Cars">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/logo/placeholder-logo.png">
+
+    <!-- Favicon -->
+    <link rel="icon" href="assets/logo/favicon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<button id="scrollTopBtn" class="scroll-top">
+    ↑
+</button>
+<body>
+
+<!-- ==========================================
+     HEADER
+=========================================== -->
+
+<header class="header">
+
+    <div class="container">
+
+        <div class="navbar">
+
+            <!-- Logo -->
+
+            <a href="index.html" class="logo">
+
+                <img src="assets/logo/logo.png"
+                     alt="AMG Luxury Wheels Logo">
+
+                <span>AMG Luxury Wheels</span>
+
+            </a>
+
+            <!-- Navigation -->
+
+            <nav class="nav">
+
+                <ul class="nav-links">
+
+                    <li><a href="index.html" class="active">Home</a></li>
+
+                    <li><a href="cars.html">Available Cars</a></li>
+
+                    <li><a href="about.html">About</a></li>
+
+                    <li><a href="contact.html">Contact</a></li>
+
+                    <li>
+
+                        <a href="admin-login.html"
+                           class="admin-btn">
+
+                            Admin
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </nav>
+
+            <!-- Mobile Button -->
+
+            <button
+                class="menu-toggle"
+                aria-label="Open Menu">
+
+                ☰
+
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!-- ==========================================
+     HERO
+=========================================== -->
+
+<!-- ==========================================
+     PREMIUM HERO SECTION
+========================================== -->
+
+<section class="hero">
+
+    <div class="container">
+
+        <div class="hero-grid">
+
+            <!-- Left -->
+
+            <div class="hero-content">
+
+                <span class="hero-badge">
+                    Premium Quality • Trusted Dealership
+                </span>
+
+                <h1>
+
+                    Premium
+                    <span>Pre-Owned Cars</span>
+                    You Can Trust
+
+                </h1>
+
+                <p>
+
+                    Discover carefully inspected vehicles from trusted brands,
+                    backed by transparent pricing and a hassle-free buying experience.
+
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="cars.html" class="btn btn-primary">
+                        Browse Cars
+                    </a>
+
+                    <a href="contact.html" class="btn btn-outline">
+                        Contact Us
+                    </a>
+
+                </div>
+
+                <div class="hero-stats">
+
+                    <div class="stat-box">
+
+                        <h3>500+</h3>
+
+                        <p>Cars Sold</p>
+
+                    </div>
+
+                    <div class="stat-box">
+
+                        <h3>1000+</h3>
+
+                        <p>Happy Customers</p>
+
+                    </div>
+
+                    <div class="stat-box">
+
+                        <h3>10+</h3>
+
+                        <p>Years Experience</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Right -->
+
+            <div class="hero-image">
+
+                <img
+                src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1400&q=90"
+                alt="Premium Used Car">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ==========================================
+     WHY CHOOSE US
+=========================================== -->
+<!-- ==========================================
+     LATEST ARRIVALS
+========================================== -->
+
+<section class="latest-arrivals">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span class="hero-badge">New Stock</span>
+
+            <h2>Latest Arrivals</h2>
+
+
+
+        </div>
+
+        <div class="cars-grid" id="latestCars">
+
+</div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+     WHY CHOOSE US
+========================================== -->
+
+<section class="why-us">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span class="hero-badge">Why Choose Us</span>
+
+            <h2>Buy With Confidence</h2>
+
+            <p>
+                Every vehicle is carefully inspected to provide a safe and hassle-free buying experience.
+            </p>
+
+        </div>
+
+        <div class="why-grid">
+
+            <div class="why-card">
+
+                <div class="why-icon">
+
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+<path d="M5 17h14l-1-5H6l-1 5z"/>
+
+<circle cx="7.5" cy="17.5" r="1.5"/>
+
+<circle cx="16.5" cy="17.5" r="1.5"/>
+
+<path d="M7 12l2-4h6l2 4"/>
+
+</svg>
+
+</div>
+
+                <h3>Quality Inspected</h3>
+
+                <p>
+                    Every car is thoroughly inspected before being listed.
+                </p>
+
+            </div>
+
+            <div class="why-card">
+
+                <div class="why-icon">
+
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+<path d="M20 12V7L12 3L4 7V12"/>
+
+<path d="M4 12L12 16L20 12"/>
+
+<path d="M12 16V21"/>
+
+</svg>
+
+</div>
+
+                <h3>Fair Pricing</h3>
+
+                <p>
+                    Transparent pricing with no hidden charges.
+                </p>
+
+            </div>
+
+            <div class="why-card">
+
+                <div class="why-icon">
+
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+
+<path d="M9.5 12l2 2 4-4"/>
+
+</svg>
+
+</div>
+
+                <h3>Trusted Dealer</h3>
+
+                <p>
+                    Honest service and customer satisfaction are our priority.
+                </p>
+
+            </div>
+
+            <div class="why-card">
+
+                <div class="why-icon">
+
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+
+<path d="M14 2v6h6"/>
+
+<path d="M9 13h6"/>
+
+<path d="M9 17h4"/>
+
+</svg>
+
+</div>
+
+                <h3>Verified Documents</h3>
+
+                <p>
+                    Complete documentation for every listed vehicle.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+     REVIEWS PLACEHOLDER
+=========================================== -->
+
+<!-- ==========================================
+     CUSTOMER REVIEWS
+========================================== -->
+
+<section class="reviews">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span class="hero-badge">Testimonials</span>
+
+            <h2>Customer Reviews</h2>
+
+            Rated highly by customers for quality vehicles, transparent pricing, and reliable service.
+
+        </div>
+
+        <div class="why-grid">
+
+            <div class="why-card">
+
+                <div class="why-icon">⭐</div>
+
+                <h3>⭐ 4.6 Google Rating</h3>
+
+<p>
+Rated 4.6/5 by customers for quality vehicles and reliable service.
+</p>
+
+            </div>
+
+            <div class="why-card">
+
+                <div class="why-icon">⭐</div>
+
+                <h3>Trusted Buying Experience</h3>
+
+<p>
+Customers appreciate our transparent process, honest guidance, and smooth vehicle delivery.
+</p>
+
+            </div>
+
+            <div class="why-card">
+
+                <div class="why-icon">⭐</div>
+
+                <h3>Quality Pre-Owned Cars</h3>
+
+<p>
+Every vehicle is carefully inspected before being offered for sale.
+</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+     INSTAGRAM PLACEHOLDER
+=========================================== -->
+
+<!-- ==========================================
+     INSTAGRAM
+========================================== -->
+
+<section class="instagram">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span class="hero-badge">Follow Us</span>
+
+            <h2>Instagram Gallery</h2>
+
+            Explore our latest arrivals, customer deliveries, and showroom highlights on Instagram.
+
+        </div>
+
+        <div class="cars-grid instagram-grid">
+
+    <a href="https://www.instagram.com/amg_luxurywheels/" target="_blank">
+        <img src="assets/instagram/insta1.jpg" alt="Instagram Post" class="instagram-image">
+    </a>
+
+    <a href="https://www.instagram.com/amg_luxurywheels/" target="_blank">
+        <img src="assets/instagram/insta2.jpg" alt="Instagram Post" class="instagram-image">
+    </a>
+
+    <a href="https://www.instagram.com/amg_luxurywheels/" target="_blank">
+        <img src="assets/instagram/insta3.jpg" alt="Instagram Post" class="instagram-image">
+    </a>
+
+    <a href="https://www.instagram.com/amg_luxurywheels/" target="_blank">
+        <img src="assets/instagram/insta4.jpg" alt="Instagram Post" class="instagram-image">
+    </a>
+
+</div>
+
+        <div style="text-align:center; margin-top:30px;">
+
+    <a href="https://www.instagram.com/amg_luxurywheels/"
+       target="_blank"
+       class="btn btn-primary">
+        Follow on Instagram
+    </a>
+
+</div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+     CONTACT CTA
+=========================================== -->
+
+<!-- ==========================================
+     CONTACT SECTION
+========================================== -->
+
+<section class="contact-cta">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span class="hero-badge">Get In Touch</span>
+
+            <h2>Looking for a Specific Car?</h2>
+
+            <p>
+                Contact us today. We'll help you find the perfect vehicle.
+            </p>
+
+        </div>
+
+        <div class="hero-buttons">
+
+            <a href="tel:9700717159" class="btn btn-primary">
+                📞 Call Now
+            </a>
+
+            <a href="https://wa.me/9700717159" target="_blank" class="btn btn-outline">
+                💬 WhatsApp
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+     FOOTER
+=========================================== -->
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+
+                <h3>AMG Luxury Wheels</h3>
+
+                <p>
+                    Your trusted destination for quality pre-owned cars.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h4>Quick Links</h4>
+
+                <ul>
+
+                    <li><a href="index.html">Home</a></li>
+
+                    <li><a href="cars.html">Available Cars</a></li>
+
+                    <li><a href="about.html">About</a></li>
+
+                    <li><a href="contact.html">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+            <div>
+
+                <h4>Contact</h4>
+
+                <p>📞 +91 9700717159<br>
+                       +91 9396812619</p>
+                
+
+                <p>📧 amgwheelsweb@gmail.com</p>
+
+                <p>📍 Tulasi Nagar, Kanuru,
+Vijayawada, Andhra Pradesh 520007</p>
+
+            </div>
+
+            <div>
+
+                <h4>Business Hours</h4>
+
+                <p>Mon - Sun</p>
+
+                <p>7:00 AM - 11:00 PM</p>
+
+                <p>We are available 24/7 for calls and WhatsApp messages.</p>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+
+            © 2026 AMG Luxury Wheels. All Rights Reserved.
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- JavaScript -->
+<script src="js/app.js"></script>
+<script type="module" src="js/home.js"></script>
+
+</body>
+</html>
