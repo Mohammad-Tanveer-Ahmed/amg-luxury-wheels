@@ -51,7 +51,7 @@ async function loadEnquiries(){
 <div class="car-actions">
 
 <a
-href="tel:${enquiry.phone}"
+href="tel:+91${enquiry.phone}"
 class="btn btn-outline">
 
 Call
@@ -59,7 +59,7 @@ Call
 </a>
 
 <a
-href="https://wa.me/9700717159${enquiry.phone}"
+href="https://wa.me/91${enquiry.phone}"
 target="_blank"
 class="btn btn-primary">
 

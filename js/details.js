@@ -123,7 +123,7 @@ onclick="changeImage('${image}')">
 <div class="contact-buttons">
 
 <a
-href="tel:9391153500"
+href="tel:+919700717159"
 class="btn btn-outline">
 
 📞 Call Now
@@ -131,7 +131,7 @@ class="btn btn-outline">
 </a>
 
 <a
-href="https://wa.me/9700717159?text=${encodeURIComponent(
+href="https://wa.me/919700717159?text=${encodeURIComponent(
 `Hello,
 
 I'm interested in the following vehicle:
